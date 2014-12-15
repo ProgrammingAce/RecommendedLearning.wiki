@@ -30,3 +30,12 @@ http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671027034
 How to Win Friends and Influence People
 
 The official wiki page gives a far better rundown than I can summarize. Here are [https://en.wikipedia.org/wiki/How_to_Win_Friends_and_Influence_People#Twelve_Things_This_Book_Will_Do_For_You Twelve things this book will do for you]
+
+===== Videos =====
+
+https://www.usenix.org/conference/lisa14/conference-program/presentation/lehtonen
+
+Burnout and Ops
+
+From the speaker's abstract:
+<blockquote>The first bout of burnout is inevitable. How are we to know our limits until we run in to them? Burnout, sufficiently advanced, is permanent damage. I've recovered from bad situations in both startups and a huge corporation. I am going to share some war-stories and describe the fixes that I implemented to protect my long-term livelihood.</blockquote>
