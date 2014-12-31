@@ -1,0 +1,6 @@
+https://www.usenix.org/conference/lisa14/conference-program/presentation/lehtonen
+
+Burnout and Ops
+
+From the speaker's abstract:
+<blockquote>The first bout of burnout is inevitable. How are we to know our limits until we run in to them? Burnout, sufficiently advanced, is permanent damage. I've recovered from bad situations in both startups and a huge corporation. I am going to share some war-stories and describe the fixes that I implemented to protect my long-term livelihood.</blockquote>
