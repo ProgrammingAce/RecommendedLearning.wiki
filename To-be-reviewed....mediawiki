@@ -1,0 +1,10 @@
+Continuous Deployment: Implementation with Ansible and Docker<br />
+http://technologyconversations.com/2014/12/29/continuous-deployment-implementation-with-ansible-and-docker/
+<br />
+<br />
+Building Self-Healing Applications with Saltstack<br />
+http://bencane.com/2014/12/30/building-self-healing-applications-with-salt-api
+<br />
+<br />
+The DevOps culture, and how to change it in your team
+http://www.miraclegroup.com/blog/entry/the-devops-culture
