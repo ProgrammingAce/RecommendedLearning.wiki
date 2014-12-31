@@ -1,12 +1,17 @@
 == Recommended Learning Resources ==
 
 === Systems Administration / DevOps ===
-[[Administration Videos|Videos]]<br />
+===== Videos =====
+[[Hardcore linux troubleshooting tools and methodologies]]<br />
 <br />
 === Security ===
-[[Security Videos| Videos]]<br />
+[[Bruce Schneiers keynote at QCon 2014]]<br />
+[[Logging with ElasticSearch, Logstash, and Kibana]]<br />
 <br />
 
 === Personal Development ===
-[[Personal Development Books|Books]]<br />
-[[Personal Development Videos|Videos]]<br />
+===== Books =====
+[[Time Management for System Administrators]]<br />
+[[How to Win Friends and Influence People]]<br />
+===== Videos =====
+[[Burnout and Ops]]<br />
