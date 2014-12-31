@@ -1,0 +1,7 @@
+This is a video from Netflix's Senior Performance Architect going deep on linux troubleshooting and analysis. This video covers a wide variety of tools for every ring of the OS model, and some troubleshooting steps that may come in handy.
+
+Video: <br />
+https://www.youtube.com/watch?v=SN7Z0eCn0VY
+
+Slide Desk:<br />
+http://www.brendangregg.com/Slides/LinuxConEU2014_LinuxPerfTools.pdf
