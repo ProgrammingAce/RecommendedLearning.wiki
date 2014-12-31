@@ -1,0 +1,5 @@
+https://www.youtube.com/watch?v=q3zBcESd9z0
+
+Logging with ElasticSearch, Logstash, and Kibana
+
+A DefCon 22 talk about the ELK logging stack. This is a cool video talking about how to setup a sane logging system. He goes into the pains of logging, and how to configure your ELK stack to deal with them.
