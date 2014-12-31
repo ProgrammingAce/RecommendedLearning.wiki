@@ -1,0 +1,16 @@
+http://www.amazon.com/Management-System-Administrators-Thomas-Limoncelli/dp/0596007833
+
+Time Management for System Administrators
+
+One of my favorite books to recommend to IT staff. It covers:
+* How to arrange your work area to minimize interuptions
+* How to take all of the various 'work input' streams, and combine them into a single tasklist. Input streams for sysadmins come from the ticket queue, email, bosses directions, local emergencies, and walkups.
+* Why clearing your tasklist daily is important for mental health
+* A 3 step cycle to clear your tasklist every day.
+----
+
+http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671027034
+
+How to Win Friends and Influence People
+
+The official wiki page gives a far better rundown than I can summarize. Here are [https://en.wikipedia.org/wiki/How_to_Win_Friends_and_Influence_People#Twelve_Things_This_Book_Will_Do_For_You Twelve things this book will do for you]
