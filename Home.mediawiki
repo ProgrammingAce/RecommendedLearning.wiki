@@ -15,4 +15,4 @@
 [[Time Management for System Administrators]]<br />
 [[How to Win Friends and Influence People]]<br />
 ===== Videos =====
-[[Burnout and Ops]]<br />
+[[Burnout and Ops| Dealing with burnout in IT]]<br />
