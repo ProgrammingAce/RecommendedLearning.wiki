@@ -10,3 +10,5 @@ The DevOps culture, and how to change it in your team
 http://www.miraclegroup.com/blog/entry/the-devops-culture
 <br />
 <br />
+Linux debugging tutorial
+http://www.dedoimedo.com/computers/linux-system-debugging-super.html
