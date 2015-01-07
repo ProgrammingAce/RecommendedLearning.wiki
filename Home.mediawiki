@@ -20,5 +20,8 @@
 [[Burnout and Ops| Dealing with burnout in IT]]<br />
 [[How to negotiate your salary]]<br />
 <br />
+=== Recommend Software ===
+[[Mac Software]]
+<br />
 <br />
 [[To be reviewed...]]
