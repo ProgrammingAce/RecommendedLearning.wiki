@@ -7,7 +7,6 @@ Recommended Mac software (Updated January 2015)
 * [http://www.vmware.com/products/fusion VMware Fusion] - Fusion really only comes in handy when I need to virtualize an OS X environment. Otherwise VirtualBox does most of the heavy lifting.
 
 ===== Usability =====
-* [http://www.techsmith.com/snagit.html SnagIt] - An application for recording screenshots and videos for documentation. Lets you annotate your recordings on the fly.
 * [http://mizage.com/divvy/ Divvy] - A tool that lets you quickly move and resize your applications using keyboard or mouse shortcuts. This comes in handy when switching between multiple monitors or resolutions, like when moving an application from my retina display to a projector.
 * [http://www.alfredapp.com/ Alfred] - Alfred is a more powerful replacement for the built in spotlight search. [http://v1support.alfredapp.com/comparison-chart Here is a list of features compared to spotlight.]
 * [https://screenhero.com/ ScreenHero] - ScreenHero is a screen sharing program designed specifically for developers, its feature set is well suited to remote pairing. When sharing your screen, both parties get their own mouse cursor, and either can type at any time. You can switch which side of the connection is sharing their screen with the press of a button. ScreenHero works surprisingly well with connections overseas, I've used it to connect from the US to both England and India.
@@ -29,3 +28,5 @@ Recommended Mac software (Updated January 2015)
 ===== Documentation =====
 * [https://www.omnigroup.com/omnigraffle OmniGraffle] - OmniGraffle is a powerful tool for creating diagrams. It has a steep learning curve, but once you've watched a few tutorial videos, you shouldn't have too many problems. I use it for creating flow charts, system diagrams, or rack drawings.
 * [https://www.omnigroup.com/omniplan OmniPlan] - From the same people who make OmniGraffle. OmniPlan strictly does gantt charts, but it does them well. OmniPlan is my goto choice when I need to put together a project plan that relies on multiple teams and a high number of dependancies. It was my primary tool when managing contractors to build out a new office at work. It was key in discovering non-obvious dependancies... "No, you can't deliver the server equipment until after the floors are installed".
+* [http://www.techsmith.com/snagit.html SnagIt] - An application for recording screenshots and videos for documentation. Lets you annotate your recordings on the fly.
+* [https://github.com/gollum/gollum/wiki Gollum] - Gollum is the wiki software that github and gitlab use for their git repos. Running it on your local PC, you can setup a wiki without needing github/gitlab.
