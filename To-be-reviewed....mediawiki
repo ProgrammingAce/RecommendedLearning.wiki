@@ -12,3 +12,9 @@ http://www.miraclegroup.com/blog/entry/the-devops-culture
 <br />
 Linux debugging tutorial
 http://www.dedoimedo.com/computers/linux-system-debugging-super.html
+<br />
+<br />
+awesome-courses - List of awesome university courses for learning Computer Science!
+https://github.com/prakhar1989/awesome-courses
+<br />
+<br />
