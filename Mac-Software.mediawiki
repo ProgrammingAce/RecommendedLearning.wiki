@@ -1,11 +1,5 @@
 Recommended Mac software (Updated January 2015)
 
-===== Virtualization =====
-* [https://www.vagrantup.com/ Vagrant] - A command line application to easily manage and provision virtual machines. This is my goto for setting up testing environments, as you can build as many VMs in as many configurations as you need.
-* [https://www.packer.io/ Packer] - Packer lets you build a specific machine configuration to be loaded into Vagrant. This is particularly handy if your provisioning is complicated or slow; you can build the image once with Packer, then bring it up and down quickly with Vagrant. We use this at work to build hardened vagrant images that can be turned over to our dev teams.
-* [https://www.virtualbox.org/ VirtualBox] - Free workstation virtualization with few bells and whistles. VirtualBox integrates well with Vagrant and Packer.
-* [http://www.vmware.com/products/fusion VMware Fusion] - Fusion really only comes in handy when I need to virtualize an OS X environment. Otherwise VirtualBox does most of the heavy lifting.
-
 ===== Usability =====
 * [http://mizage.com/divvy/ Divvy] - A tool that lets you quickly move and resize your applications using keyboard or mouse shortcuts. This comes in handy when switching between multiple monitors or resolutions, like when moving an application from my retina display to a projector.
 * [http://www.alfredapp.com/ Alfred] - Alfred is a more powerful replacement for the built in spotlight search. [http://v1support.alfredapp.com/comparison-chart Here is a list of features compared to spotlight.]
@@ -16,6 +10,14 @@ Recommended Mac software (Updated January 2015)
 * [http://www.airserver.com/ AirServer] - Turns your computer (Mac or PC) into a target for AirPlay devices. This comes in handy if I want to share or record the screen from my iPad. I will often display my iPad screen on my Mac during a meeting, and use that instead of drawing on a whiteboard.
 * [https://www.keepassx.org/ KeePassX] - The Mac version of the open source password vault software. I use dropbox to sync my password database to all of my devices. This is the first application I install on every machine.
 * [https://www.google.com/chrome/devices/chromecast/ Chromecast] - Turn any TV into a second monitor. Chromecast is a quick and dirty way to throw a presentation up in a meeting room. I also use it if I'm working from home to run training videos in the background.
+
+===== Virtualization =====
+* [https://www.vagrantup.com/ Vagrant] - A command line application to easily manage and provision virtual machines. This is my goto for setting up testing environments, as you can build as many VMs in as many configurations as you need.
+* [https://www.packer.io/ Packer] - Packer lets you build a specific machine configuration to be loaded into Vagrant. This is particularly handy if your provisioning is complicated or slow; you can build the image once with Packer, then bring it up and down quickly with Vagrant. We use this at work to build hardened vagrant images that can be turned over to our dev teams.
+* [https://www.virtualbox.org/ VirtualBox] - Free workstation virtualization with few bells and whistles. VirtualBox integrates well with Vagrant and Packer.
+* [http://www.vmware.com/products/fusion VMware Fusion] - Fusion really only comes in handy when I need to virtualize an OS X environment. Otherwise VirtualBox does most of the heavy lifting.
+
+
 
 ===== Systems Administration =====
 * [http://www.netspotapp.com/ NetSpot] - NetSpot is an all-in-one troubleshooting tool for WiFi. It shows you all the information you could want about local access points (signal strength, connection type, signal-to-noise ratio) and also lets you create heat maps to find weak coverage in your environment. I find NetSpot works better than Fluke's similar software for a fraction of the price.
