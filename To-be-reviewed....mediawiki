@@ -18,3 +18,7 @@ awesome-courses - List of awesome university courses for learning Computer Scien
 https://github.com/prakhar1989/awesome-courses
 <br />
 <br />
+AWS Tips I Wish I'd Known Before I Started
+https://wblinks.com/notes/aws-tips-i-wish-id-known-before-i-started/
+<br />
+<br />
