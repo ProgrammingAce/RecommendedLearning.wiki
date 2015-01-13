@@ -5,5 +5,27 @@ The 2015 Network and Distributed System Security (NDSS) Symposium will be hosted
 This 3.5 day event, attended annually by researchers and practitioners from industry, academia, and government, features presentations on original research and talks by industry leaders. Topics covered include distributed systems and networks, web security and privacy, intrusion detection and attack analysis, anonymity and cryptographic systems, security protocols and policies, languages and systems security, malware, spam and more.
 <br />
 http://www.internetsociety.org/events/ndss-symposium-2015
-
 -----
+
+B-sides Chicago
+
+??? unknown
+<br />
+<br />
+https://securechicago.org/upcomingevents/
+
+===== Systems Administration =====
+LISA is the premier conference for IT operations, where systems engineers, operations professionals, and academic researchers share real-world knowledge about designing, building, and maintaining the critical systems of our interconnected world.
+<br />
+<br />
+LISA15 will take place November 8–13, 2015, at the Wardman Park Marriott Hotel in Washington, D.C.
+<br />
+https://www.usenix.org/conference/lisa15
+-----
+
+Monitorama<br />
+Monitorama takes place June 15-17, 2015 in the Gerding Theater at The Armory in Portland, Oregon. Our first two days will include a series of single-track sessions designed to educate and inspire. The event will culminate on the third day with our annual "hack day", including a number of Open Source workshops.
+<br />
+Cost: $300
+<br />
+http://monitorama.com/index.html
