@@ -6,13 +6,13 @@
 ===== Books =====
 [[Tmux Improving the console|Tmux - Improving the console]]
 <br />
+===== Conferences =====
+[[2015 Conferences]]
 === Security ===
 ===== Videos =====
 [[Bruce Schneiers keynote at QCon 2014]]<br />
 [[Logging with ElasticSearch, Logstash, and Kibana]]<br />
 <br />
-===== Conferences ====
-[[2015 Conferences]]
 
 === Personal Development ===
 ===== Books =====
