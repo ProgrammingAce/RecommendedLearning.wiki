@@ -1,0 +1,9 @@
+===== Security =====
+The 2015 Network and Distributed System Security (NDSS) Symposium will be hosted February 8-11, 2015 at the Catamaran Resort Hotel and Spa in San Diego, California.
+<br />
+<br />
+This 3.5 day event, attended annually by researchers and practitioners from industry, academia, and government, features presentations on original research and talks by industry leaders. Topics covered include distributed systems and networks, web security and privacy, intrusion detection and attack analysis, anonymity and cryptographic systems, security protocols and policies, languages and systems security, malware, spam and more.
+<br />
+http://www.internetsociety.org/events/ndss-symposium-2015
+
+-----
