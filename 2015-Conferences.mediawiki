@@ -4,6 +4,8 @@ The 2015 Network and Distributed System Security (NDSS) Symposium will be hosted
 <br />
 This 3.5 day event, attended annually by researchers and practitioners from industry, academia, and government, features presentations on original research and talks by industry leaders. Topics covered include distributed systems and networks, web security and privacy, intrusion detection and attack analysis, anonymity and cryptographic systems, security protocols and policies, languages and systems security, malware, spam and more.
 <br />
+Cost: $720
+<br />
 http://www.internetsociety.org/events/ndss-symposium-2015
 -----
 
@@ -29,3 +31,10 @@ Monitorama takes place June 15-17, 2015 in the Gerding Theater at The Armory in 
 Cost: $300
 <br />
 http://monitorama.com/index.html
+-----
+OSCon <br />
+OSCON is where all of the pieces come together: developers, innovators, businesspeople, and investors. In the early days, this trailblazing O'Reilly event was focused on changing mainstream business thinking and practices; today OSCON is about real-world practices and how to successfully implement open source in your workflow or projects.
+<br />
+Price: $1,500?
+<br />
+http://www.oscon.com/open-source-2015
