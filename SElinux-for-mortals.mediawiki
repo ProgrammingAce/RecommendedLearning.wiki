@@ -1,0 +1,9 @@
+http://youtu.be/bQqX3RWn0Yw
+
+From the 2013 Red Hat Summit, one of RH's senior security trainers covers virtually everything you need to know about getting off the ground with SElinux. This talk covers:
+
+* Basic troubleshooting steps and tools
+* How to enable SElinux on a server without breaking it
+* The easy way to read SElinux error messages
+
+The talk then walks you through troubleshooting several different scenarios.
