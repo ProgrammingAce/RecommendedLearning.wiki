@@ -22,3 +22,8 @@ AWS Tips I Wish I'd Known Before I Started
 https://wblinks.com/notes/aws-tips-i-wish-id-known-before-i-started/
 <br />
 <br />
+http://stopdisablingselinux.com/
+<br />
+<br />
+SElinux for mortals<br />
+http://youtu.be/bQqX3RWn0Yw
