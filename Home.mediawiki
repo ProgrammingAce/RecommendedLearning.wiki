@@ -3,6 +3,7 @@
 === Systems Administration / DevOps ===
 ===== Videos =====
 [[Hardcore linux troubleshooting tools and methodologies]]<br />
+[[SElinux for mortals]]<br />
 ===== Books =====
 [[Tmux Improving the console|Tmux - Improving the console]]
 <br />
@@ -12,6 +13,7 @@
 ===== Videos =====
 [[Bruce Schneiers keynote at QCon 2014]]<br />
 [[Logging with ElasticSearch, Logstash, and Kibana]]<br />
+[[SElinux for mortals]]<br />
 <br />
 
 === Personal Development ===
