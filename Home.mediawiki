@@ -4,6 +4,7 @@
 ===== Videos =====
 [[Hardcore linux troubleshooting tools and methodologies]]<br />
 [[SElinux for mortals]]<br />
+[[Building a successful configuration management system]]
 ===== Books =====
 [[Tmux Improving the console|Tmux - Improving the console]]
 <br />
