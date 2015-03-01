@@ -1,0 +1,3 @@
+From Sascha Bates at Ops Con 2013, this is a talk about the easy mistakes you can make when building a config management system. It references Chef quite  a bit, but applies to any similar system.<br />
+
+https://www.youtube.com/watch?v=pHmU0aNkENc
